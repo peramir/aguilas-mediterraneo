@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#102c31">
+    <meta
+      name="description"
+      content="Águilas, el Mediterráneo que estabas buscando. Descubre playas, calas y planes para tus vacaciones en Murcia."
+    >
+    <title>Águilas · Mediterráneo por descubrir</title>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__image" role="img" aria-label="Costa mediterránea bañada por el sol"></div>
+        <header class="topbar">
+          <a class="brand" href="#" aria-label="Águilas, inicio">
+            <span class="brand__mark" aria-hidden="true">A</span>
+            <span>ÁGUILAS <small>MURCIA · ESPAÑA</small></span>
+          </a>
+          <span class="topbar__note">Costa Cálida · Mar Mediterráneo</span>
+        </header>
+
+        <div class="hero__content">
+          <p class="eyebrow"><span></span> TU PRÓXIMO LUGAR FAVORITO</p>
+          <h1 id="hero-title">El Mediterráneo<br>te está <em>esperando.</em></h1>
+          <p class="hero__intro">Un rincón luminoso de Murcia para perder la prisa, encontrar el mar y quedarse un poco más.</p>
+          <button class="discover-button" type="button" aria-expanded="false" aria-controls="discover-panel">
+            <span>Descubre Águilas</span>
+            <span class="discover-button__icon" aria-hidden="true">↓</span>
+          </button>
+        </div>
+
+        <div class="hero__bottom">
+          <span>37°24′ N&nbsp; 1°35′ O</span>
+          <span class="scroll-hint"><span class="scroll-hint__line"></span> DESLIZA PARA EXPLORAR</span>
+          <span>01 — 03</span>
+        </div>
+      </section>
+
+      <section class="discover" id="discover-panel" hidden aria-labelledby="discover-title">
+        <div class="discover__inner">
+          <p class="eyebrow eyebrow--dark">UNA INVITACIÓN A QUEDARTE</p>
+          <h2 id="discover-title">Pequeña ciudad.<br><em>Inmenso Mediterráneo.</em></h2>
+          <div class="discover__copy">
+            <img
+              class="discover__photo"
+              src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85"
+              alt="Olas turquesas llegando a una playa mediterránea"
+              loading="lazy"
+            >
+            <h3>Tu verano tiene nombre: Águilas.</h3>
+            <p>Entre calas de agua transparente y paseos junto al mar, Águilas te invita a disfrutar sin mirar el reloj. Aquí los días empiezan con salitre, siguen con sobremesas largas y siempre encuentran un motivo para volver a la playa.</p>
+            <p>Ven a descubrir su costa, su sabor mediterráneo y esa forma tan sencilla de hacer que las vacaciones se sientan de verdad.</p>
+          </div>
+          <button class="close-button" type="button">Volver al paisaje <span aria-hidden="true">↑</span></button>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <span>ÁGUILAS, REGIÓN DE MURCIA</span>
+      <span>HECHO PARA SOÑAR CON EL MAR</span>
+    </footer>
+  </body>
+</html>
